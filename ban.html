@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Başvur Sayacı</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #007bff, #00c6ff);
+      font-family: Arial, sans-serif;
+      color: white;
+    }
+
+    .btn {
+      background-color: white;
+      color: #007bff;
+      font-size: 32px;
+      font-weight: bold;
+      padding: 20px 60px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #007bff;
+      color: white;
+      transform: scale(1.05);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    }
+
+    #sayac {
+      margin-top: 30px;
+      font-size: 24px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <button class="btn" onclick="tikla()">Başvur</button>
+  <div id="sayac">Tıklama sayısı: 0</div>
+
+  <script>
+    let sayac = 0;
+    function tikla() {
+      sayac++;
+      document.getElementById("sayac").innerText = "Tıklama sayısı: " + sayac;
+    }
+  </script>
+</body>
+</html>
